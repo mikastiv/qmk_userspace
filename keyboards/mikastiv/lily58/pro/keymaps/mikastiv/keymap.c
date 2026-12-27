@@ -138,7 +138,7 @@ init_rgb_matrix(void) {
 #ifdef RGB_MATRIX_ENABLE
     rgb_matrix_enable_noeeprom();
     rgb_matrix_mode_noeeprom(RGB_MATRIX_SOLID_COLOR);
-    rgb_matrix_sethsv_noeeprom(HSV_RED);
+    rgb_matrix_sethsv_noeeprom(HSV_CYAN);
 #endif
 }
 
@@ -171,10 +171,10 @@ layer_state_set_user(layer_state_t state) {
 #ifdef RGB_MATRIX_ENABLE
     switch (get_highest_layer(state)) {
         case GAMING:
-            rgb_matrix_sethsv_noeeprom(HSV_TEAL);
+            rgb_matrix_sethsv_noeeprom(HSV_RED);
             break;
         default:
-            rgb_matrix_sethsv_noeeprom(HSV_RED);
+            rgb_matrix_sethsv_noeeprom(HSV_CYAN);
             break;
     }
 #endif
